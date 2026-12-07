@@ -90,38 +90,6 @@ I'm passionate about crafting clean, efficient, and impactful digital experience
 
 ---
 
-## 📈 GitHub Stats & Contribution Activity
-
-<div align="center">
-  <a href="https://github.com/Thyaga-Theekshana">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=Thyaga-Theekshana&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Thyaga's GitHub Stats" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Thyaga-Theekshana?tab=repositories">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thyaga-Theekshana&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-  </a>
-</div>
-
-<br/>
-
-<!-- Contribution Graph -->
-<div align="center">
-  <a href="https://github.com/Thyaga-Theekshana">
-    <img src="https://ghchart.rshah.org/00c9ff/Thyaga-Theekshana" width="100%" alt="Thyaga's GitHub Contribution Graph" />
-  </a>
-</div>
-
-<br/>
-
-<!-- Streak Stats (optional; remove if not needed) -->
-<div align="center">
-  <a href="https://github.com/Thyaga-Theekshana">
-    <img src="https://streak-stats.demolab.com/?user=Thyaga-Theekshana&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  </a>
-</div>
-
----
-
 ## 🤝 Let's Connect
 
 <div align="center">
